@@ -19,8 +19,7 @@ const Projects = () => {
       ],
       image: "https://images.unsplash.com/photo-1554774853-719586f82d77?w=600",
       github: "#",
-      demo: "#",
-      isMain: true
+      demo: "#"
     },
     {
       title: "Samajik Portal",
@@ -29,8 +28,7 @@ const Projects = () => {
       features: ["Student Management", "Matrimony Module", "Job Portal", "Member Profiles"],
       image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600",
       github: "#",
-      demo: "#",
-      isMain: false
+      demo: "#"
     },
     {
       title: "Dental Care",
@@ -39,8 +37,7 @@ const Projects = () => {
       features: ["Appointment Booking", "Patient Records", "Admin Panel", "Email Notifications"],
       image: "https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=600",
       github: "#",
-      demo: "#",
-      isMain: false
+      demo: "#"
     },
     {
       title: "Creative Cube",
@@ -49,8 +46,7 @@ const Projects = () => {
       features: ["Product Listings", "Shopping Cart", "User Auth", "Order Management"],
       image: "https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?w=600",
       github: "#",
-      demo: "#",
-      isMain: false
+      demo: "#"
     }
   ];
 
@@ -79,20 +75,8 @@ const Projects = () => {
               animate={inView ? { opacity: 1, y: 0, rotateX: 0 } : {}}
               transition={{ delay: index * 0.2, duration: 0.6 }}
               whileHover={{ y: -10, scale: 1.02 }}
-              className={`group relative bg-white/5 rounded-2xl overflow-hidden backdrop-blur-sm border transition-all ${
-                project.isMain 
-                  ? 'border-primary/50 shadow-lg shadow-primary/20' 
-                  : 'border-white/10'
-              }`}
+              className="group relative bg-white/5 rounded-2xl overflow-hidden backdrop-blur-sm border border-white/10 transition-all"
             >
-              {project.isMain && (
-                <div className="absolute top-4 right-4 z-10">
-                  <span className="bg-gradient-to-r from-primary to-secondary text-white text-xs px-3 py-1 rounded-full font-semibold">
-                    Main Project
-                  </span>
-                </div>
-              )}
-              
               <div className="relative overflow-hidden h-56">
                 <motion.img
                   src={project.image}
